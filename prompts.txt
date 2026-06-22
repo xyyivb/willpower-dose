@@ -1,0 +1,36 @@
+Prompt 1 — Generate First Website
+
+Please generate a complete one-page cultural product website for “Willpower Dose / 意志劑量”.
+
+Create three separate files:
+1. index.html
+2. style.css
+3. script.js
+
+The website must include:
+Hero, Product Story, Cultural Background, Features, User Scenarios, Design Highlights, Product Details, and Contact.
+
+Design style:
+Premium minimal, black-white-gray gradient, clean spacing, strong typography, high-end cultural product website feeling.
+
+Product concept:
+Willpower Dose is a functional coffee packaging design based on five levels of willpower: 20%, 40%, 60%, 80%, and 100%. Each aluminum can represents a different mental state: Start, Focus, Continue, Endure, and Overcome.
+
+Please output the complete code for all three files.
+Prompt 2 — Improve Website Design
+
+Please improve the current Willpower Dose website.
+
+First, analyze what feels unclear, plain, or inconsistent.
+Then revise the website into a stronger premium minimal cultural product brand page.
+
+Revision goals:
+1. Make the hero section more impressive and product-focused.
+2. Strengthen the cultural story about coffee, pressure, willpower, and daily ritual.
+3. Make the five willpower levels more visually clear.
+4. Improve spacing, typography, hierarchy, and mobile readability.
+5. Keep the black-white-gray premium minimal style.
+6. Make the website feel less like a report and more like a real product brand page.
+
+Please update index.html, style.css, and script.js if needed.
+Keep the code beginner-friendly.
